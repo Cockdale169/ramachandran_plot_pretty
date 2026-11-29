@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Ramachandran Plot — 3D 結構生物學自學實驗室</title>
+    <title>Ramachandran Plot — 3D Structural Biology Studio</title>
     <link rel="stylesheet" href="css/style.css">
     <script type="importmap">
         {
@@ -14,7 +14,9 @@
         }
     </script>
 </head>
-<body>
+<body class="theme-dark">
+    <!-- Realistic Night Sky Starfield & Milky Way Canvas (Dark Mode) -->
+    <canvas id="starfieldCanvas" aria-hidden="true"></canvas>
     <!-- 懸浮氣泡字典 -->
     <div id="vocabTooltip">
         <div class="tt-title" id="ttTitle">名詞解釋</div>
@@ -36,6 +38,7 @@
                     </svg>
                 </span>
                 <span>Ramachandran Studio</span>
+                <span class="brand-pro-tag">3D LAB</span>
             </div>
             <div class="nav-meta">
                 <button class="nav-action-btn" id="themeToggleBtn" title="切換淺色 / Pro 深色鈦金主題">🌙 深色</button>
@@ -50,17 +53,42 @@
         </div>
     </nav>
 
-    <!-- Editorial Hero -->
+    <!-- Editorial Hero (QuC Liquid Glass Centered Style) -->
     <header class="hero-section">
         <div class="hero-copy">
             <div class="hero-eyebrow">Interactive Structural Biology · 3D Lab</div>
             <h1 class="hero-title">拉氏圖 <span>Ramachandran Plot</span> 3D 自學實驗室</h1>
             <p class="hero-subtitle">從胜肽鍵 1.5 鍵共振、紐曼投影視角到三股膠原蛋白超螺旋，以即時物理引擎探索蛋白質折疊的幾何密碼。</p>
         </div>
-        <div class="hero-specs">
-            <span class="spec-chip"><i style="background:#0071e3;"></i>Studio PBR 光影渲染</span>
-            <span class="spec-chip"><i style="background:#34c759;"></i>即時 NeRF 多肽鏈物理</span>
-            <span class="spec-chip"><i style="background:#af52de;"></i>4K 高斯核密度等高線</span>
+        <div class="hero-specs bento-strip">
+            <div class="spec-chip bento-card">
+                <span class="bento-icon blue">🧊</span>
+                <div class="bento-meta">
+                    <div class="bento-label">3D Engine</div>
+                    <div class="bento-val">Studio PBR · NeRF</div>
+                </div>
+            </div>
+            <div class="spec-chip bento-card">
+                <span class="bento-icon purple">🧬</span>
+                <div class="bento-meta">
+                    <div class="bento-label">Side Chains</div>
+                    <div class="bento-val">20 AAs + Pre-Pro</div>
+                </div>
+            </div>
+            <div class="spec-chip bento-card">
+                <span class="bento-icon blue">📊</span>
+                <div class="bento-meta">
+                    <div class="bento-label">Contours</div>
+                    <div class="bento-val">4K KDE · Free Energy</div>
+                </div>
+            </div>
+            <div class="spec-chip bento-card">
+                <span class="bento-icon green">🔒</span>
+                <div class="bento-meta">
+                    <div class="bento-label">PDB Analyzer</div>
+                    <div class="bento-val">100% Client-Side</div>
+                </div>
+            </div>
         </div>
     </header>
 
